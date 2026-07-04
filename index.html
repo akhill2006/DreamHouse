@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <style>
+    .hover-red:hover{
+        filter: invert(21%) sepia(100%) saturate(7414%) hue-rotate(359deg) brightness(94%) contrast(117%) !important;
+        transition: filter 0.2s ease-in-out !important;
+    }
+    </style>  
+</head>
+<body>
+               <div class="top d-flex p-0" style="background-color: rgba(9, 9, 9, 0.682);">
+                    <div class="d-flex flex-row align-items-center g-2" style="color:black">
+                        <div class="d-flex flex-row first-para">
+                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/ff5a3c/marker.png" alt="marker"/>
+                            <p class="head-style" style="padding-left:5px;">Hyderabad,Telangana,India</p>
+                        </div>
+                        <div class="d-flex flex-row first-para">
+                            <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ff5a3c/new-post.png" alt="new-post"/>
+                            <p class="head-style" style="padding-left:5px;">contact.Dreamhouse.com</p>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-row justify-content-end align-items-center w-100">
+                        <div class="d-flex flex-row gap-2">
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" alt="facebook-new"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter--v1.png" alt="twitter--v1"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new--v1.png" alt="instagram-new--v1"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png" alt="linkedin"/>
+                        </div>
+                        <div class="upperpage" onclick="Listing()">
+                            <span>Add Listing</span>
+                        </div>
+                    </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="row sticky-header">
+                    <div class="col-12 p-0">
+                        <div class="img-fluid">
+                        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
+                            <div class="container-fluid px-md-5">
+                                <a class="navbar-brand d-flex align-items-center" href="#">
+                                    
+                                    <img width="40" height="40" class="me-2" src="https://img.icons8.com/external-smashingstocks-glyph-smashing-stocks/66/ff2c4c/external-Home-smooth-conceptual-smashingstocks-glyph-smashing-stocks.png" alt="logo"/>
+                                    
+                                    <span class="fw-bold text-dark fs-4">DreamHouse</span>
+                                </a>
+                                <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel"> 
+                                    <div class="offcanvas-header border-bottom">
+                                        <h5 class="offcanvas-title d-flex align-items-center" id="offcanvasNavbarLabel">
+                                            <img width="30" height="30" class="me-2" src="https://img.icons8.com/external-smashingstocks-glyph-smashing-stocks/66/ff2c4c/external-Home-smooth-conceptual-smashingstocks-glyph-smashing-stocks.png" alt="logo"/>
+                                            <span class="fw-bold">DreamHouse</span>
+                                        </h5>
+                                        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                                    </div>
+                                    <div class="offcanvas-body">
+                                        <ul class="navbar-nav mx-auto mb-2 gap-3 mb-lg-0 fw-semibold text-uppercase" style="font-size: 0.9rem;">
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#Home">Home</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#About">About</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#Service">Service</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#Property">Property</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#Blog">Blog</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#Contact">Contact</a>
+                                            </li>
+                                        </ul>
+                                        <div class="d-flex align-items-center justify-content-start justify-content-lg-end">
+                                            <img class="hover-red searchimg" width="30" height="30" src="https://img.icons8.com/material-outlined/24/search--v1.png" alt="search--v1"/>
+                                            <img class="hover-red searchimg" width="30" height="30" src="https://img.icons8.com/ios/50/gender-neutral-user--v4.png" alt="gender-neutral-user--v4"/>
+                                            <img class="hover-red searchimg" width="30" height="30" src="https://img.icons8.com/sf-regular/48/shopping-cart.png" alt="shopping-cart"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+                </div>
+                <div class="row" id="Home" style="margin-top:8%;">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <p class="parast"><img class="houseimg" width="15" height="15" src="https://img.icons8.com/metro/26/FFA500/home.png" alt="home"/>Real Estate Agency</p>
+                        <h1 class="headst">Find Your Dream House From Us</h1>
+                        <div class="card-sp1 d-flex flex-colmun">
+                            <hr class="accent-line">
+                            <p class="para2st">Discover a place that matches your lifestyle, comfort, and dreams. Explore beautiful homes and take the first step toward finding the perfect place to call your own.</p>
+                        </div>
+                        <button class="btnst" onclick="showMessage()">Make An Inquiry</button>
+                    </div>
+                    <div class="col-lg-6 col-md-4 col-sm-12 align-items-center">
+                        <div style="width:100%; height:100%;" class="imgh">
+                            <img style="margin-top:10%;" src="house1.jpg" class="text-center img-fluid"/>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex flex-row justify-content-between align-items-center" style="margin-top:15%;">
+                        <div>
+                            <h1 id="navii" style="font-size:30px; font-weight: bold;">Best home in your city</h1>
+                            <p style="font-size:17px; color:grey;">Explore beautiful homes in prime locations that match your needs and dreams.</p>
+                        </div>
+                        <!--<div class="d-flex flex-row ms-auto">
+                            <button class="explore">Explore More<img style="margin-left:10px;" width="18" height="18" src="https://img.icons8.com/ios-filled/50/0000ff/up-right-arrow.png" alt="up-right-arrow"/></button>
+                        </div>-->
+                    </div>
+                    <div>
+                        <div class="row align-items-center justify-content-center">
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house3.jpg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$710.68</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">COVA Home Realty</h1>
+                                    <p style="font-size:15px; color:grey;">1901 Thornridge Cir, Shiloh, Hawali 81063</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">10</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">8</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">2356</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house5.webp" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$630.44</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">Exit Realty</h1>
+                                    <p style="font-size:15px; color:grey;">2972 Westheimer Shiloh, Hawali Rd.85486</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">5</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">4</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1630</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                            <!--<div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house6.jpg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$472.22</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">The Real Estate Group</h1>
+                                    <p style="font-size:15px; color:grey;">1901 Thornridge Cir, Shiloh, Hawali 81063</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">8</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">5</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1240</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>-->
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house4.jpg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$576.28</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">757 Realty</h1>
+                                    <p style="font-size:15px; color:grey;">4140 Parker Rd. Allentown, New Mexico 31134</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">6</p>
+                                            <p style="font-size: 15px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">6</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1260</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house12.jpeg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$473.85</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">Beach Pros Reality Inc. </h1>
+                                    <p style="font-size:15px; color:grey;">2751 Ash Dr. San Jose, South Dakota.</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">10</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">8</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">2356</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                            <!--<div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house14.jpg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$115.85</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">Keller Williams Elite Town Cent..</h1>
+                                    <p style="font-size:15px; color:grey;">3517 W. Gray St. utic, Pennnsylvania</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">8</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">8</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1980</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>-->
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+                                <img src="about-house11.jpg" style="background-color: #0000ff" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$739.65</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">All Pros Real Estate</h1>
+                                    <p style="font-size:15px; color:grey;">2118 Thornridge  Cir, Syracuse,Connecticut 35624</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">4</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">5</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1569</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="about-card col-lg-3 col-md-4 col-sm-6 m-2">
+
+                                <img src="about-house1.jpg" class="about-img img-fluid"/>
+                                <div style="padding:3%;">
+                                    <h1 class="head-do">$948.22</h1>
+                                    <h1 style="font-size:15px; font-family: Arial, Helvetica, sans-serif;">FIT Reality</h1>
+                                    <p style="font-size:15px; color:grey;">4517 Washington Ave . Manchester, Kentucky 39495</p>
+                                    <hr>
+                                    <div class="d-flex flex-row">
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/bed.png" alt="bed"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">3</p>
+                                            <p style="font-size: 15px; color:rgb(0, 0, 0);font-weight: bold;">Bed</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/ios-filled/50/000000/shower-and-tub.png" alt="shower-and-tub"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">2</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Bath</p>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center about-bed">
+                                            <img style="margin-right:6px;" width="20" height="20" src="https://img.icons8.com/windows/32/000000/square-full.png" alt="square-full"/>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold; padding-right: 3px;">1120</p>
+                                            <p style="font-size: 10px; color:rgb(0, 0, 0);font-weight: bold;">Sqft</p>
+                                        </div>  
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div id="About">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img width="100%" height="70%" src="shopping1.webp">
+                            </div>
+                                <div class="col-lg-6" style="float: right;">
+                                    <div>
+                                        <p class="para-about">About Us</p>
+                                        <h1>The Leading Real Estate Rental MarketPlace.</h1>
+                                        <p style="color:grey;">Over 30,000 people work for us in more than 70 countires all over.This breadth of global coverage with specialist services.</p>
+                                    </div>
+                                    <div class="row">
+                                        <p class="col-lg-5 col-md-5 d-flex align-items-center mb-3 para"><img class="img-b" width="50" height="50" src="https://img.icons8.com/ios/50/FF461F/home--v1.png" alt="home--v1"/>Smart Home Design</p>
+                                        <p class="col-lg-5 col-md-5 d-flex align-items-center mb-3 para"><img class="img-b" width="50" height="50" src="https://img.icons8.com/ios/50/FF461F/leaf--v1.png" alt="leaf--v1"/>Beautiful Scence About</p>
+                                        <p class="col-lg-5 col-md-5 d-flex align-items-center mb-3 para"><img class="img-b" width="50" height="50" src="https://img.icons8.com/carbon-copy/50/FF461F/wine-glass.png" alt="wine-glass"/>Exceptional lifestyle</p>
+                                        <p class="col-lg-5 col-md-5 d-flex align-items-center mb-3 para"><img class="img-b" width="50" height="50" src="https://img.icons8.com/external-kmg-design-basic-outline-kmg-design/50/FF461F/external-shield-e-commerce-kmg-design-basic-outline-kmg-design.png" alt="external-shield-e-commerce-kmg-design-basic-outline-kmg-design"/>Complete 24/7 Security</p>
+                                    </div>
+                                    <div>
+                                        <div class="card-sp text-center">
+                                            <hr class="accent1-line">
+                                            <div class="quote-p">
+                                                <p>"Enimand minim veniam quiz mostrud exection llamcolabires".Find Your Perfect Place to live</p>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <button class="btnst1" onclick="Service()">OUR SERVICES</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                <div id="Service">
+                    <div style="text-align: center;">
+                        <p class="para-about1">Our Services</p>
+                        <h1 class="service-head">Our Main Focus</h1>
+                    </div>
+                    <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-xs-11 focus_card">
+                        <img class="home-icon" width="104" height="64" src="https://img.icons8.com/external-kmg-design-detailed-outline-kmg-design/64/ff4c2c/external-home-insurance-insurance-kmg-design-detailed-outline-kmg-design.png" alt="external-home-insurance-insurance-kmg-design-detailed-outline-kmg-design"/>
+                        <h1 class="ser-head">Buy a Home</h1>
+                        <p class="ser-para">
+                        over 1 millon+ homes for sale available on the website. we can match you with a house you will want want to call home.
+                        </p>
+                        <p class="ser-para1">Find A Home <img class="ser-img" width="22" height="22" src="https://img.icons8.com/windows/32/808080/long-arrow-right.png" alt="long-arrow-right"/></p>
+                    </div>                   
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-xs-11 focus_card">
+                        <img class="home-icon" width="104" height="64" src="https://img.icons8.com/external-phatplus-lineal-phatplus/64/ff4c2c/external-home-money-phatplus-lineal-phatplus.png" alt="external-home-money-phatplus-lineal-phatplus"/>
+                        <h1 class="ser-head">Rent a Home</h1>
+                        <p class="ser-para">
+                        over 1 millon+ homes for sale available on the website. we can match you with a house you will want want to call home.
+                        </p>
+                        <p class="ser-para1">Find A Home <img class="ser-img" width="22" height="22" src="https://img.icons8.com/windows/32/808080/long-arrow-right.png" alt="long-arrow-right"/></p>                        
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-12 col-xs-11 focus_card">
+                        <img class="home-icon" width="104" height="64" src="https://img.icons8.com/external-itim2101-lineal-itim2101/64/ff4c2c/external-insurance-home-security-itim2101-lineal-itim2101.png" alt="external-insurance-home-security-itim2101-lineal-itim2101"/><h1 class="ser-head">Sell a Home</h1>
+                        <p class="ser-para">
+                        over 1 millon+ homes for sale available on the website. we can match you with a house you will want want to call home.
+                        </p>
+                        <p class="ser-para1">Find A Home <img class="ser-img" width="22" height="22" src="https://img.icons8.com/windows/32/808080/long-arrow-right.png" alt="long-arrow-right"/></p>                           
+                    </div>
+                </div>
+                </div> 
+                <div id="Property" style="margin-top: 5%;">
+                    <div style="text-align: center;">
+                        <p class="para-about1">Properties</p>
+                        <h1 class="service-head">Featured Listings</h1>
+                    </div>
+                    <div class="pro-card-scroll" style="margin-bottom:5%;">
+                        <div class="d-flex flex-column propertie-card">
+                            <div class="img-pro">
+                                <!--<img src="real4.jpg" class="img-fluid"/>-->
+                                <div class="d-flex m-3">
+                                    <div class="target-box">
+                                        <button class="btn-col"></button>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center" style="padding-top:45%;">
+                                    <div class="d-flex flex-row align-items-center pl-2" >
+                                        <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/marker.png" alt="marker"/>
+                                        <p class="mb-0" style="color:white; font-weight:bold; font-size:15px;">Belmont Gardens,Chicago</p>
+                                    </div>  
+                                    <div class="d-flex flex-row align-items-center pr-3">
+                                        <div class="d-flex flex-row align-items-center pr-1">
+                                            <p class="mb-0" style="color:white; font-size: 15px; padding-right:2px; font-weight:bold;">4</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/camera--v1.png" alt="camera--v1"/>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center pl-1">
+                                            <p class="mb-0" style="color:white;">2</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/stamp/32/ffffff/stack.png" alt="stack"/>  
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p style="color:#ff4c2c; font-size:30px; font-weight: bold; padding-left:2%; padding-top: 2%;">$34,900 <span style="color:#ff4c2c; font-size:12px;">/ Month</span></p>
+                            <h3 class="pro-head pl-3">New Apartment Nice View</h3>
+                            <p class="pro-para pl-3">Beautiful Hude 1 family House in Heart Of Westbury.Newly Renovated With New Wood</p>
+                            <div class="d-flex flex-content-between align-items-center" style="display: flex; padding-left: 10px;">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3</p>
+                                        <img width="20" height="16" src="https://img.icons8.com/badges/48/828282/bed.png" alt="bed"/>
+                                    </div>
+                                    <p style="font-size: 15px; color:grey; margin:0">Bedrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">2</p>
+                                        <img width="20" height="20" src="https://img.icons8.com/ios/50/828282/shower-and-tub.png" alt="shower-and-tub"/> 
+                                    </div>
+                                    <p style="font-size: 15px; color:grey;">Bathrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row align-items-center box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3450</p>
+                                        <img width="17" height="17" src="https://img.icons8.com/ios/50/square-90.png" alt="square-90"/> 
+                                    </div>
+                                        <p style="font-size: 15px; color:grey;">Square Ft</p>
+                                </div>  
+                            </div>
+                            
+                            <hr class="hor1" style="background-color:red;">
+                            <div class="d-flex flex-row">
+                                <img class="img-r" src="image.jpg"/>
+                                <div class="d-flex flex-column justify-content-center" style="padding-top:10px; padding-left:15px; padding-right: 22%;">
+                                    <h1 style="font-size: 15px;">William Seklo</h1>
+                                    <p style="color:grey; font-size: 12px;">Estate Agents</p>
+                                </div>
+                                <div class="d-flex flex-row align-items-center">
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/resize-diagonal--v1.png" alt="resize-diagonal--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/like--v1.png" alt="like--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/plus--v1.png" alt="plus--v1"/>                                    
+                                </div>
+                            </div>                     
+                        </div>
+                        <div class="d-flex flex-column propertie-card">
+                            <div class="img-pro1">
+                                <!--<img src="real4.jpg" class="img-fluid"/>-->
+                                <div class="d-flex m-3">
+                                    <div class="target-box">
+                                        <button class="btn-col"></button>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center" style="padding-top:45%;">
+                                    <div class="d-flex flex-row align-items-center pl-2" >
+                                        <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/marker.png" alt="marker"/>
+                                        <p class="mb-0" style="color:white; font-weight:bold; font-size:15px;">Belmont Gardens,Chicago</p>
+                                    </div>  
+                                    <div class="d-flex flex-row align-items-center pr-3">
+                                        <div class="d-flex flex-row align-items-center pr-1">
+                                            <p class="mb-0" style="color:white; font-size: 15px; padding-right:2px; font-weight:bold;">4</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/camera--v1.png" alt="camera--v1"/>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center pl-1">
+                                            <p class="mb-0" style="color:white;">2</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/stamp/32/ffffff/stack.png" alt="stack"/>  
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p style="color:#ff4c2c; font-size:30px; font-weight: bold; padding-left:2%; padding-top: 2%;">$34,900 <span style="color:#ff4c2c; font-size:12px;">/ Month</span></p>
+                            <h3 class="pro-head pl-3">Modern Apartments</h3>
+                            <p class="pro-para pl-3">Beautiful Hude 1 family House in Heart Of Westbury.Newly Renovated With New Wood</p>
+                            <div class="d-flex flex-content-between align-items-center" style="display: flex; padding-left: 10px;">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3</p>
+                                        <img width="20" height="16" src="https://img.icons8.com/badges/48/828282/bed.png" alt="bed"/>
+                                    </div>
+                                    <p style="font-size: 15px; color:grey; margin:0">Bedrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">2</p>
+                                        <img width="20" height="20" src="https://img.icons8.com/ios/50/828282/shower-and-tub.png" alt="shower-and-tub"/> 
+                                    </div>
+                                    <p style="font-size: 15px; color:grey;">Bathrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row align-items-center box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3450</p>
+                                        <img width="17" height="17" src="https://img.icons8.com/ios/50/square-90.png" alt="square-90"/> 
+                                    </div>
+                                        <p style="font-size: 15px; color:grey;">Square Ft</p>
+                                </div>  
+                            </div>
+                            
+                            <hr class="hor1" style="background-color:red;">
+                            <div class="d-flex flex-row">
+                                <img class="img-r" src="image.jpg"/>
+                                <div class="d-flex flex-column justify-content-center" style="padding-top:10px; padding-left:15px; padding-right: 22%;">
+                                    <h1 style="font-size: 15px;">William Seklo</h1>
+                                    <p style="color:grey; font-size: 12px;">Estate Agents</p>
+                                </div>
+                                <div class="d-flex flex-row align-items-center">
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/resize-diagonal--v1.png" alt="resize-diagonal--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/like--v1.png" alt="like--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/plus--v1.png" alt="plus--v1"/>                                    
+                                </div>
+                            </div>                     
+                        </div>
+                        <div class="d-flex flex-column propertie-card">
+                            <div class="img-pro2">
+                                <!--<img src="real4.jpg" class="img-fluid"/>-->
+                                <div class="d-flex m-3">
+                                    <div class="target-box">
+                                        <button class="btn-col"></button>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center" style="padding-top:45%;">
+                                    <div class="d-flex flex-row align-items-center pl-2" >
+                                        <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/marker.png" alt="marker"/>
+                                        <p class="mb-0" style="color:white; font-weight:bold; font-size:15px;">Belmont Gardens,Chicago</p>
+                                    </div>  
+                                    <div class="d-flex flex-row align-items-center pr-3">
+                                        <div class="d-flex flex-row align-items-center pr-1">
+                                            <p class="mb-0" style="color:white; font-size: 15px; padding-right:2px; font-weight:bold;">4</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/camera--v1.png" alt="camera--v1"/>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center pl-1">
+                                            <p class="mb-0" style="color:white;">2</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/stamp/32/ffffff/stack.png" alt="stack"/>  
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p style="color:#ff4c2c; font-size:30px; font-weight: bold; padding-left:2%; padding-top: 2%;">$34,900 <span style="color:#ff4c2c; font-size:12px;">/ Month</span></p>
+                            <h3 class="pro-head pl-3">Comfortable Apartments</h3>
+                            <p class="pro-para pl-3">Beautiful Hude 1 family House in Heart Of Westbury.Newly Renovated With New Wood</p>
+                            <div class="d-flex flex-content-between align-items-center" style="display: flex; padding-left: 10px;">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3</p>
+                                        <img width="20" height="16" src="https://img.icons8.com/badges/48/828282/bed.png" alt="bed"/>
+                                    </div>
+                                    <p style="font-size: 15px; color:grey; margin:0">Bedrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">2</p>
+                                        <img width="20" height="20" src="https://img.icons8.com/ios/50/828282/shower-and-tub.png" alt="shower-and-tub"/> 
+                                    </div>
+                                    <p style="font-size: 15px; color:grey;">Bathrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row align-items-center box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3450</p>
+                                        <img width="17" height="17" src="https://img.icons8.com/ios/50/square-90.png" alt="square-90"/> 
+                                    </div>
+                                        <p style="font-size: 15px; color:grey;">Square Ft</p>
+                                </div>  
+                            </div>
+                            
+                            <hr class="hor1" style="background-color:red;">
+                            <div class="d-flex flex-row">
+                                <img class="img-r" src="image.jpg"/>
+                                <div class="d-flex flex-column justify-content-center" style="padding-top:10px; padding-left:15px; padding-right: 22%;">
+                                    <h1 style="font-size: 15px;">William Seklo</h1>
+                                    <p style="color:grey; font-size: 12px;">Estate Agents</p>
+                                </div>
+                                <div class="d-flex flex-row align-items-center">
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/resize-diagonal--v1.png" alt="resize-diagonal--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/like--v1.png" alt="like--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/plus--v1.png" alt="plus--v1"/>                                    
+                                </div>
+                            </div>                     
+                        </div>
+                        <div class="d-flex flex-column propertie-card">
+                            <div class="img-pro3">
+                                <!--<img src="real4.jpg" class="img-fluid"/>-->
+                                <div class="d-flex m-3">
+                                    <div class="target-box">
+                                        <button class="btn-col"></button>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center" style="padding-top:45%;">
+                                    <div class="d-flex flex-row align-items-center pl-2" >
+                                        <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/marker.png" alt="marker"/>
+                                        <p class="mb-0" style="color:white; font-weight:bold; font-size:15px;">Belmont Gardens,Chicago</p>
+                                    </div>  
+                                    <div class="d-flex flex-row align-items-center pr-3">
+                                        <div class="d-flex flex-row align-items-center pr-1">
+                                            <p class="mb-0" style="color:white; font-size: 15px; padding-right:2px; font-weight:bold;">4</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/camera--v1.png" alt="camera--v1"/>
+                                        </div>
+                                        <div class="d-flex flex-row align-items-center pl-1">
+                                            <p class="mb-0" style="color:white;">2</p>
+                                            <img width="20" height="20" src="https://img.icons8.com/stamp/32/ffffff/stack.png" alt="stack"/>  
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p style="color:#ff4c2c; font-size:30px; font-weight: bold; padding-left:2%; padding-top: 2%;">$34,900 <span style="color:#ff4c2c; font-size:12px;">/ Month</span></p>
+                            <h3 class="pro-head pl-3">Luxary Villa in Rego Park</h3>
+                            <p class="pro-para pl-3">Beautiful Hude 1 family House in Heart Of Westbury.Newly Renovated With New Wood</p>
+                            <div class="d-flex flex-content-between align-items-center" style="display: flex; padding-left: 10px;">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3</p>
+                                        <img width="20" height="16" src="https://img.icons8.com/badges/48/828282/bed.png" alt="bed"/>
+                                    </div>
+                                    <p style="font-size: 15px; color:grey; margin:0">Bedrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">2</p>
+                                        <img width="20" height="20" src="https://img.icons8.com/ios/50/828282/shower-and-tub.png" alt="shower-and-tub"/> 
+                                    </div>
+                                    <p style="font-size: 15px; color:grey;">Bathrooms</p>
+                                </div>
+                                <hr class="hori">
+                                <div>
+                                    <div class="d-flex flex-row align-items-center box-bed">
+                                        <p style="color:rgb(128, 128, 128); font-size: 15px; padding-right:3px;">3450</p>
+                                        <img width="17" height="17" src="https://img.icons8.com/ios/50/square-90.png" alt="square-90"/> 
+                                    </div>
+                                        <p style="font-size: 15px; color:grey;">Square Ft</p>
+                                </div>  
+                            </div>
+                            
+                            <hr class="hor1" style="background-color:red;">
+                            <div class="d-flex flex-row">
+                                <img class="img-r" src="image.jpg"/>
+                                <div class="d-flex flex-column justify-content-center" style="padding-top:10px; padding-left:15px; padding-right: 22%;">
+                                    <h1 style="font-size: 15px;">William Seklo</h1>
+                                    <p style="color:grey; font-size: 12px;">Estate Agents</p>
+                                </div>
+                                <div class="d-flex flex-row align-items-center">
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/resize-diagonal--v1.png" alt="resize-diagonal--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/like--v1.png" alt="like--v1"/>
+                                    <img class="hover-red1 arrow" width="40" height="40" src="https://img.icons8.com/ios/50/595959/plus--v1.png" alt="plus--v1"/>                                    
+                                </div>
+                            </div>                     
+                        </div>
+                    </div>
+                </div>
+                <div id="Buliding">
+                    <div style="text-align: center;">
+                        <p class="para-about1">Our Aminities</p>
+                        <h1 class="service-head">Buliding Aminities</h1>
+                    </div>
+                    <div class="row m-4 align-items-center justify-content-center">
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/sf-regular/48/ff4c2c/ff4c2c/car.png" alt="car"/>
+                        <p class="bulid-para">Parking Space</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/ios/50/ff4c2c/water.png" alt="water"/>  
+                        <p class="bulid-para">Swimming Pool</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/material-outlined/24/ff4c2c/security-checked.png" alt="security-checked"/>
+                        <p class="bulid-para">Private Security</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/hatch/64/ff4c2c/heart-with-pulse.png" alt="heart-with-pulse"/>
+                        <p class="bulid-para">Medical Center</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/ios/50/ff4c2c/library-building.png" alt="library-building"/> 
+                        <p class="bulid-para">Library Area</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/ios-filled/50/ff4c2c/double-bed.png" alt="double-bed"/>  
+                        <p class="bulid-para">King Size Beds</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/windows/32/ff4c2c/home.png" alt="home"/>    
+                        <p class="bulid-para">Smart Homes</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                    <div class="bulid-card col-xl-3 col-lg-3 col-md-4 col-sm-6 col-xs-6 m-2">
+                        <img class="bulid-img" width="80" height="80" src="https://img.icons8.com/ios/50/ff4c2c/football2.png" alt="football2"/>  
+                        <p class="bulid-para">Kid's Playland</p>
+                        <img class="bulid-arrow" width="40" height="40" src="https://img.icons8.com/ios-filled/50/ff4c2c/long-arrow-right.png" alt="long-arrow-right"/>
+                    </div>
+                </div>
+                </div>
+                <div id="Blog" style="margin-top:10%;">
+                    <div style="text-align: center;">
+                        <p class="para-about1">News & Blogs</p>
+                        <h1 class="service-head">Leatest News Feeds</h1>
+                    </div>
+                    <div class="over-card">
+                        
+                        <div class="blog-card">
+                            <img class="blog-img" src="blog4.jpg">
+                            <div style="padding:5%; background-color: aliceblue;">
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row pr-3">
+                                        <img width="18" height="18" src="https://img.icons8.com/ios-glyphs/30/ff4c2c/user-male--v1.png" alt="user-male--v1"/>
+                                        <p class="blog-para">by. Admin</p>
+                                    </div>
+                                    <div class="d-flex flex-row">
+                                        <img width="16" height="16" src="https://img.icons8.com/ios-filled/50/ff4c2c/price-tag.png" alt="price-tag"/>
+                                        <p class="blog-para" style="padding-left: 5px;font-size:15px;">Interior</p>
+                                    </div>
+                                </div>
+                                <h1 class="blog-head">The Most Inspiring Interior Design Of 2021</h1>
+                                <hr>
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row">
+                                        <img width="18" height="18" src="https://img.icons8.com/external-goofy-solid-kerismaker/96/ff4c2c/external-Desk-Calender-stationery-goofy-solid-kerismaker.png" alt="external-Desk-Calender-stationery-goofy-solid-kerismaker"/>  
+                                        <p class="blog-para pl-2">April 02,2026</p>
+                                    </div>
+                                    <p class="More-read">Read More</p> 
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blog-card">
+                            <img class="blog-img" src="blog2.jpg">
+                            <div style="padding:5%; background-color: aliceblue;">
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row pr-3">
+                                        <img width="18" height="18" src="https://img.icons8.com/ios-glyphs/30/ff4c2c/user-male--v1.png" alt="user-male--v1"/>
+                                        <p class="blog-para">by. Admin</p>
+                                    </div>
+                                    <div class="d-flex flex-row">
+                                        <img width="16" height="16" src="https://img.icons8.com/ios-filled/50/ff4c2c/price-tag.png" alt="price-tag"/>
+                                        <p class="blog-para" style="padding-left: 5px;font-size:15px;">Interior</p>
+                                    </div>
+                                </div>
+                                <h1 class="blog-head">The Most Inspiring Interior Design Of 2021</h1>
+                                <hr>
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row">
+                                        <img width="18" height="18" src="https://img.icons8.com/external-goofy-solid-kerismaker/96/ff4c2c/external-Desk-Calender-stationery-goofy-solid-kerismaker.png" alt="external-Desk-Calender-stationery-goofy-solid-kerismaker"/>  
+                                        <p class="blog-para pl-2">April 02,2026</p>
+                                    </div>
+                                    <p class="More-read">Read More</p> 
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blog-card">
+                            <img class="blog-img" src="blog3.jpg">
+                            <div style="padding:5%; background-color:aliceblue;">
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row pr-3">
+                                        <img width="18" height="18" src="https://img.icons8.com/ios-glyphs/30/ff4c2c/user-male--v1.png" alt="user-male--v1"/>
+                                        <p class="blog-para">by. Admin</p>
+                                    </div>
+                                    <div class="d-flex flex-row">
+                                        <img width="16" height="16" src="https://img.icons8.com/ios-filled/50/ff4c2c/price-tag.png" alt="price-tag"/>
+                                        <p class="blog-para" style="padding-left: 5px;font-size:15px;">Interior</p>
+                                    </div>
+                                </div>
+                                <h1 class="blog-head">The Most Inspiring Interior Design Of 2021</h1>
+                                <hr>
+                                <div class="d-flex flex-row">
+                                    <div class="d-flex flex-row">
+                                        <img width="18" height="18" src="https://img.icons8.com/external-goofy-solid-kerismaker/96/ff4c2c/external-Desk-Calender-stationery-goofy-solid-kerismaker.png" alt="external-Desk-Calender-stationery-goofy-solid-kerismaker"/>  
+                                        <p class="blog-para pl-2">April 02,2026</p>
+                                    </div>
+                                    <p class="More-read">Read More</p> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin:0 15px 15% 25px;">
+                    <div style="text-align: center;">
+                        <p class="para-about1">Our Customers</p>
+                    </div>
+                    <div class="d-flex flex-row justify-content-between align-items-center">
+                        <div>
+                            <h1 style="font-size:30px; font-weight: bold;">We help 1000+ Family Find</h1>
+                            <h1 style="font-size:30px; font-weight: bold;">Their True Home</h1>
+                        </div>
+                        <!--<div class="d-flex ms-auto">
+                            <button class="explore">View All Stories<img style="margin-left:10px;" width="18" height="18" src="https://img.icons8.com/ios-filled/50/0000ff/up-right-arrow.png" alt="up-right-arrow"/></button>
+                        </div>-->
+                    </div>
+                    <div class="d-flex flex-row align-items-center" style="margin-bottom:4%;">
+                        <img src="user1.jpg" class="custom"/>
+                        <img src="user2.jpg" class="custom"/>
+                        <img src="user3.jpg" class="custom"/>
+                        <img src="user4.jpg" class="custom"/>
+                        <div class="custom1">99+</div>
+                    </div>
+                    <div class="row align-items-center">
+                        <div class="col-lg-4 col-md-6 col-sm-12 family1 m-1">
+                            <h1 class="rate-head">Bodhu Venu</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="rating5.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-5 col-sm-12 family2 m-1">
+                            <h1 class="rate-head">Vemapthi Akshay</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="rating4.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-5 col-sm-12 family3 m-1">
+                            <h1 class="rate-head">Kanna Mahesh</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="rating2.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-12 family4 m-1">
+                            <h1 class="rate-head">Bedorakota Reventh</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="rating3.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-12 family5 m-1">
+                            <h1 class="rate-head">Balla Balamanikanta</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="rating1.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-5 col-sm-12 family6 m-1">
+                            <h1 class="rate-head">Bupathi Hari</h1>
+                            <div class="d-flex flex-row justify-content-between align-items-center m-2">
+                            <div class="family-rating">
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                                <img width="24" height="24" src="https://img.icons8.com/fluency/48/star--v1.png" alt="star--v1"/>
+                            </div>
+                            <div class="d-flex ">
+                                <img class="custom2" src="user1.jpg"/>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="Contact" style="margin-top: 10%;">
+                <div class="d-flex flex-row justify-content-between last-card">
+                    <div>
+                        <h1 class="ex-head">Looking for a dream home?</h1>
+                        <p class="ex-para">We can help you to realize your dream comes ture</p>
+                    </div>
+                    <div class="d-flex flex-column justify-content-center">
+                        <button onclick="Buliding()" class="ex-button">Explore Properties <img width="10" height="10" src="https://img.icons8.com/ios-glyphs/30/arrow.png" alt="arrow"/></button>
+                    </div>
+                </div>
+                <div class="row last-card1 align-items-center" style="padding:10% 0 2% 2%;">
+                    <div class="col-lg-4">
+                        <img width="66" height="66" src="https://img.icons8.com/external-smashingstocks-glyph-smashing-stocks/66/ff2c4c/external-Home-smooth-conceptual-smashingstocks-glyph-smashing-stocks.png" alt="external-Home-smooth-conceptual-smashingstocks-glyph-smashing-stocks"/>
+                        <a style="color:white;" class="navbar-brand" href="#">DreamHouse</a>
+                        <p class="head-style" style="color:white;">DreamHouse is aplace to finde ,buy ,or rent your ideal home, offering comfort, security, and convenience for everyone....</p>
+                        <div>
+                            <div class="d-flex flex-row last-para">
+                                <img width="15" height="15" src="https://img.icons8.com/ios/50/ffffff/marker--v1.png" alt="marker--v1"/>
+                                <p class="head-style" style="padding-left:5px;">Hyderabad,Telangana,India</p>
+                            </div>
+                            <div class="d-flex flex-row last-para">
+                                <img width="15" height="15" src="https://img.icons8.com/ios-glyphs/30/ffffff/phone-disconnected.png" alt="phone-disconnected"/>
+                                <p class="head-style" style="padding-left:5px;">+91 040-466-8000</p>
+                            </div>
+                            <div class="d-flex flex-row last-para">
+                                <img width="15" height="15" src="https://img.icons8.com/ios-glyphs/30/ffffff/new-post.png" alt="new-post"/>
+                                <p class="head-style" style="padding-left:5px;">contact.Dreamhouse.com</p>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 4%;">
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" alt="facebook-new"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter--v1.png" alt="twitter--v1"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new--v1.png" alt="instagram-new--v1"/>
+                            <img class="end-icon" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png" alt="linkedin"/>
+                        </div>
+                    </div>
+                        <div class="col-lg-2 col-md-3" style="margin-left:10px;">
+                            <h1 class="end-head">Company</h1>
+                                <p class="end-para">About</p>
+                                <p class="end-para">Blog</p>
+                                <p class="end-para">All Products</p>
+                                <p class="end-para">Location map</p>
+                                <p class="end-para">FAQ</p> 
+                                <p class="end-para">Contact us</p>
+                        </div>
+                        <div class="col-lg-2 col-md-3">         
+                            <h1 class="end-head">Services</h1>
+                                <p class="end-para">order Tracking</p>
+                                <p class="end-para">Wish List</p>                 
+                                <p class="end-para">Login</p>                         
+                                <p class="end-para">My account</p>                                           
+                                <p class="end-para">Terms & Conditions</p>
+                                <p class="end-para">Promotional Offers</p>
+                        </div>
+                        <div class="col-lg-3 col-md-4">
+                            <h1 class="end-head">Customer Care</h1>
+                                <p class="end-para">Login</p>                 
+                                <p class="end-para">My account</p>
+                                <p class="end-para">Wish List</p>
+                                <p class="end-para">Order tracking</p>
+                                <p class="end-para">FAQ</p>
+                                <p class="end-para">Contact us</p>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <p class="end-line m-0">@2026 codewithsadeee. All Rights Reserved</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+
+</html>
